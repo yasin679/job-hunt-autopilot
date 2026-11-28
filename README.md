@@ -34,10 +34,12 @@ On first use, the skill asks you a few short rounds of questions: target roles, 
 - You stay signed in to your own job-site accounts in that browser.
 - The Excel tracker uses Claude's xlsx skill.
 
-## Install
+## Install and use
 
-1. Copy `skills/job-hunt-autopilot/` into your skills folder, or upload `SKILL.md` as a custom skill.
-2. Optional: copy `examples/candidate-profile.example.md` to `candidate-profile.md` and fill it in, to skip the interview.
+- **[INSTALL.md](INSTALL.md):** set it up in the Claude app or Claude Code, and optionally pre-fill your profile.
+- **[USAGE.md](USAGE.md):** example requests, default settings, what you get after each run, and the "Needs you" list.
+
+Quick start: install the skill, then say *"list Product Manager jobs on LinkedIn, list only, no emails"*.
 
 ## A note on job-site terms
 

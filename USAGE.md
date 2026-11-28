@@ -1,0 +1,93 @@
+# How to use
+
+Type what you want in plain words. The skill works out three settings from what you say:
+
+| Setting | Choices |
+|---|---|
+| **Sites** | all, or the ones you name (LinkedIn, Naukri, Hirist, iimjobs, Wellfound, foundit, Talent500, Shine, Randstad, Indeed, remote boards, company career sites) |
+| **Action** | **List only** (no applications) or **Apply** |
+| **Emails** | **None**, **Outreach only** (to recruiters found in hiring posts), or **Full** (outreach plus a portfolio email for every application) |
+
+At the start of every run it states the settings in one line, for example:
+
+> Running: LinkedIn + Naukri · list only · no emails
+
+If that isn't what you meant, say so and it will adjust.
+
+## First run
+
+1. Ask for anything, such as "list Product Manager jobs on LinkedIn".
+2. If there's no `candidate-profile.md` yet, Claude asks two or three short rounds of questions.
+   - **List only** needs just your target roles, cities, sites and resume headline.
+   - **Apply** also needs pay, notice period, years of experience and work-authorisation answers.
+3. Claude shows your profile back to you. Reply "yes" (or correct it) and the run starts.
+
+## Example requests
+
+### Just find jobs (no applying, no emails)
+- "just scrape LinkedIn"
+- "list Senior PM jobs on Naukri and Hirist"
+- "find remote TPM roles, list only"
+
+You get an Excel tracker. Every role has a fit rating (Strong, Possible or Skip) with a reason. Good fits are marked **To apply** with their direct links.
+
+### Apply to a shortlist you've reviewed
+- "apply to the shortlist"
+- "apply to the To-apply roles on Hirist only"
+
+### Apply, but don't write emails
+- "apply to relevant jobs on LinkedIn and Naukri, no emails"
+- "apply but don't write emails"
+
+### Only hiring posts and recruiter outreach
+- "only check LinkedIn posts and mail"
+
+Claude finds recent hiring posts and drafts an email to any address it finds in them. For posts without an email, it writes DM text into the tracker.
+
+### Everything
+- "start again" or "full run"
+
+All your sites, applications where they fit, recruiter outreach drafts, and a portfolio email draft for every application.
+
+## Setting your defaults
+
+Add a section like this to `candidate-profile.md` so you don't have to repeat yourself:
+
+```
+## Default run settings
+- Sites: LinkedIn, Naukri, Hirist
+- Action: list only
+- Emails: none
+```
+
+Anything you say in a request overrides the defaults for that run.
+
+## What you get after each run
+
+- **The Excel tracker**, with these tabs:
+  - Summary
+  - Posts & Outreach
+  - Applied
+  - To apply
+  - Not Applied (with links to company-site applications)
+  - Skipped (with reasons)
+  - All Jobs
+- **Gmail drafts**, if emails are on. These are never sent. Review each one, put in the recruiter's address if the draft is addressed to you, and send it yourself.
+- **A short report:** counts per site, any screening answers worth knowing, and a **Needs you** list.
+
+## The "Needs you" list
+
+These are things Claude stops and hands back to you:
+
+- **Captchas** such as reCAPTCHA (Randstad and others): Claude fills the form, then you tick the box and submit.
+- **Screening questions your profile can't answer truthfully.** Add the answer to your profile and Claude can finish the form next time.
+- **Sites behind bot checks** (Himalayas, HiringCafe): you open them yourself.
+- **Roles that only take applications on the company's own site.** These are listed with links.
+- **Account settings, such as location preferences, that block applications.** Claude asks before changing them.
+
+## Tips
+
+- Keep **one** resume in your profile and update it there. Claude only uses the wording listed under *Approved lines*.
+- When Claude gets a fact wrong, just correct it ("I have 6 years of PM, not 5"). It updates your profile right away.
+- Start with **list only** for a week to check the fit ratings before you let it apply.
+- Some job sites restrict automated use in their terms. Keep the volume reasonable and review what goes out under your name.
