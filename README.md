@@ -1,6 +1,6 @@
 # Job Hunt Autopilot
 
-Four Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
+Five Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
 
 ## 1. Company research and referrals (start here)
 
@@ -49,7 +49,21 @@ Give it a JD and your master resume, and say *"tailor my resume for this"*. You 
 
 Works well after jd-fit-checker gives a Strong or Good fit.
 
-## 4. Job hunt autopilot (advanced)
+## 4. Reply tracker
+
+**`skills/reply-tracker/`**
+
+Say *"check my replies"*, or schedule it daily or weekly. It:
+
+- **Reads Gmail** for interview invites, assessments, shortlists, info requests, rejections and closed roles. It matches each one to the right job in your tracker.
+- **Updates statuses** (Interview, Assessment, Replied, Rejected, Closed) and builds a **funnel by source site and fit level**, so you can see which sites actually respond.
+- **Drafts replies** to recruiters, and **one polite follow-up** for promising roles with no reply after about 7 days.
+- **Flags scams:** fees, deposits, early requests for ID or bank details.
+- Gives you a short **digest**: what needs you today, good news, closed roles, follow-ups ready.
+
+It never sends, moves, labels or deletes any email.
+
+## 5. Job hunt autopilot (advanced)
 
 **`skills/job-hunt-autopilot/`**
 
@@ -69,6 +83,7 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 | "research Travelex" / "referrals at Cvent" | Company brief and referral list (skill 1) |
 | "should I apply to this?" + a JD or post | Fit level, score, verdict, then asks about a draft (skill 2) |
 | "tailor my resume for this JD" | Tailored DOCX + PDF and a keyword match report (skill 3) |
+| "check my replies" / "follow up on my applications" | Status updates, reply and follow-up drafts, funnel, digest (skill 4) |
 | "just scrape LinkedIn" | LinkedIn · list only · no emails |
 | "list jobs on Naukri and Hirist" | Naukri + Hirist · list only · no emails |
 | "list jobs and find referrals" | All sites · list only · referrals for strong fits |

@@ -141,3 +141,21 @@ How it stays honest:
 - If the JD wants something your resume doesn't show, it asks "have you done X?". It adds the point only after you say yes, and offers to save it to your profile.
 - Titles, dates, team sizes and numbers are never changed or inflated.
 - A hard blocker from jd-fit-checker (for example a mandatory domain you don't have) is flagged first, because tailoring can't fix it.
+
+## Tracking replies and following up (reply-tracker)
+
+Say:
+- "check my replies"
+- "any responses this week?"
+- "follow up on my applications"
+
+Or ask Claude to run it every morning or every Monday as a scheduled task.
+
+It reads your Gmail since the last check (the first run looks back 30 days) and:
+- **Classifies each reply:** Interview, Assessment, Positive, Info request, Acknowledged, Viewed, Rejected, Closed, or Suspicious.
+- **Updates your tracker:** statuses never move backwards, and every event is logged with its date. It also adds a **Funnel** view by site and fit level.
+- **Drafts replies** to recruiters, using only your profile facts.
+- **Drafts one follow-up per role** for Strong or Good fits with no reply after about 7 days, if a real contact address exists. At most about 10 per run.
+- **Gives you a digest:** what needs you today, good news, closed roles, follow-ups drafted, your reply rate by site, and anything it couldn't match.
+
+It never sends, moves, labels or deletes mail, never clicks links in emails, and never accepts or declines interviews for you. It adds interview times to Calendar only if you say yes.
