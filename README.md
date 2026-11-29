@@ -1,6 +1,6 @@
 # Job Hunt Autopilot
 
-Two Claude skills for a smarter job search in India and remote roles.
+Three Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all three together.
 
 ## 1. Company research and referrals (start here)
 
@@ -24,7 +24,20 @@ Say *"research Travelex"* or *"find referrals at Cvent for the Senior PM role"*.
 
 It only uses public, professional information. It never guesses emails or collects personal contact details.
 
-## 2. Job hunt autopilot (advanced)
+## 2. JD fit checker
+
+**`skills/jd-fit-checker/`**
+
+Paste a job description or a hiring post (as text, a link or a screenshot) and ask *"should I apply to this?"*. You get:
+
+- **A fit level and score out of 100:** Strong, Good, Stretch or Weak. Any hard blocker caps the score below 50.
+- **A requirement-by-requirement match table:** Met, Partly met, Gap or Blocker.
+- **A clear verdict:** Apply, Apply with caveats, or Skip. It comes with the top matches, watch-outs, red flags, what to lead with, and the best way to apply.
+- **One question:** whether you'd like a draft (email, LinkedIn message, both, or none). It writes one only if you say yes, and nothing is sent.
+
+Paste several posts at once to get them ranked in a table.
+
+## 3. Job hunt autopilot (advanced)
 
 **`skills/job-hunt-autopilot/`**
 
@@ -34,6 +47,7 @@ Searches LinkedIn, Naukri, Hirist, iimjobs, Wellfound, foundit, Talent500, Shine
 - **List only or apply:** build a scored shortlist in Excel, or apply to the roles that fit.
 - **Emails:** none, outreach drafts to recruiters found in hiring posts, or a portfolio draft for every application.
 - **Referrals:** off, or on, which uses company-referral-finder for each strong-fit role. Needs skill 1 installed.
+- **Pairs with skill 2:** paste any job from the tracker into jd-fit-checker for a detailed fit check.
 - **One tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped, Referrals and All Jobs tabs.
 
 On first use it asks a few questions (target roles, cities, experience, pay, resume, sites) and saves them as `candidate-profile.md`.
@@ -41,6 +55,7 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 | You say | What it runs |
 |---|---|
 | "research Travelex" / "referrals at Cvent" | Company brief and referral list (skill 1) |
+| "should I apply to this?" + a JD or post | Fit level, score, verdict, then asks about a draft (skill 2) |
 | "just scrape LinkedIn" | LinkedIn · list only · no emails |
 | "list jobs on Naukri and Hirist" | Naukri + Hirist · list only · no emails |
 | "list jobs and find referrals" | All sites · list only · referrals for strong fits |
@@ -49,7 +64,7 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 | "apply to the shortlist" | The "To apply" rows · apply |
 | "start again" | Everything |
 
-## What neither skill will ever do
+## What these skills will never do
 
 - Send an email, DM or connection request. You get drafts and send them yourself.
 - Type passwords or OTPs, create accounts, or accept terms for you.
@@ -62,7 +77,7 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 - **[INSTALL.md](INSTALL.md):** set up in the Claude app or Claude Code.
 - **[USAGE.md](USAGE.md):** example requests, settings, outputs and the "Needs you" list.
 
-Quick start: install company-referral-finder and say *"research <a company you're applying to>"*.
+Quick start: install jd-fit-checker, paste a job post and ask *"should I apply?"*. Or install company-referral-finder and say *"research <a company you're applying to>"*.
 
 ## A note on job-site terms
 

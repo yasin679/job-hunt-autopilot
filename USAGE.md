@@ -109,3 +109,18 @@ You get:
 - **Drafts:** connection notes of 300 characters or less, referral requests and recruiter notes. Nothing is sent.
 
 It only uses public, professional information. It never guesses emails or collects personal contact details. For LinkedIn people search, sign in to LinkedIn in the browser yourself.
+
+## Checking one job (jd-fit-checker)
+
+Paste the job description or hiring post (text, link or screenshot), then ask:
+- "should I apply to this?"
+- "check this JD"
+- "rank these 5 posts", with several pasted together
+
+You get:
+- **Fit level and score:** Strong (80+), Good (65–79), Stretch (50–64) or Weak (below 50). A hard blocker, such as a mandatory domain, certification or location you don't have, caps the score below 50.
+- **Match table:** each requirement marked Met, Partly met, Gap or Blocker, with your evidence.
+- **Verdict:** Apply, Apply with caveats, or Skip, with the top reasons, watch-outs, red flags, what to lead with, and the best way to apply.
+- **Draft question:** email, LinkedIn message, both, or none. Drafts use only your approved resume lines. Email drafts go to Gmail with your resume attached. Nothing is sent.
+
+With several posts, you get a ranked table, and one question about which ones to draft for.
