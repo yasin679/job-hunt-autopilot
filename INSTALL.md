@@ -1,6 +1,15 @@
 # How to install
 
-The skill is one folder, `skills/job-hunt-autopilot/`. It holds `SKILL.md` (the job sweep) and `referrals.md` (company research and referrals). Always install the whole folder, so both files go together.
+There are two skill folders:
+
+- `skills/job-hunt-autopilot/`: the full job search. It holds `SKILL.md` and `referrals.md`, so always install the whole folder.
+- `skills/company-referral-finder/`: company research and referrals only, as one `SKILL.md`.
+
+Install one or both the same way. In the Claude app, make one zip per folder. In Claude Code, copy both folders:
+
+```bash
+cp -r job-hunt-autopilot/skills/* ~/.claude/skills/
+```
 
 ## Before you start
 

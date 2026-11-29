@@ -1,9 +1,9 @@
 # Job Hunt Autopilot
 
-One Claude skill, `skills/job-hunt-autopilot/`, for the whole job search:
+This repo has two Claude skills. Install either one or both.
 
-- **Job sweep:** searches job sites, lists or applies, drafts outreach, and keeps an Excel tracker (`SKILL.md`).
-- **Company research and referrals:** a full profile of a target company and a ranked list of people to ask for a referral, with draft messages (`referrals.md`).
+- **job-hunt-autopilot** (`skills/job-hunt-autopilot/`): the whole job search. It searches job sites, lists or applies, drafts outreach and keeps an Excel tracker. Company research and referrals are built in (`referrals.md`), as an optional setting.
+- **company-referral-finder** (`skills/company-referral-finder/`): company research and referrals on their own. Use it if you only want "research <company>" or "find referrals at <company>".
 
 **job-hunt-autopilot** runs your job search across LinkedIn and Indian and remote job portals. You can run all of it or only the parts you want.
 

@@ -95,6 +95,8 @@ These are things Claude stops and hands back to you:
 
 ## Company profiles and referrals
 
+This works through either skill: the Referrals setting in job-hunt-autopilot, or the standalone **company-referral-finder**.
+
 Example requests:
 - "research Razorpay for me": the full company brief.
 - "find referrals at Cvent for the Senior PM role": a ranked list of contacts plus draft messages.
