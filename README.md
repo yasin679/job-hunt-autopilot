@@ -1,57 +1,72 @@
 # Job Hunt Autopilot
 
-This repo has two Claude skills. Install either one or both.
+Two Claude skills for a smarter job search in India and remote roles.
 
-- **job-hunt-autopilot** (`skills/job-hunt-autopilot/`): the whole job search. It searches job sites, lists or applies, drafts outreach and keeps an Excel tracker. Company research and referrals are built in (`referrals.md`), as an optional setting.
-- **company-referral-finder** (`skills/company-referral-finder/`): company research and referrals on their own. Use it if you only want "research <company>" or "find referrals at <company>".
+## 1. Company research and referrals (start here)
 
-**job-hunt-autopilot** runs your job search across LinkedIn and Indian and remote job portals. You can run all of it or only the parts you want.
+**`skills/company-referral-finder/`**
 
-- **Pick your sites:** all of them, only LinkedIn, Naukri and Hirist, or just LinkedIn hiring posts.
-- **List only or apply:** build a scored shortlist in Excel without applying, or apply to the roles that fit.
-- **Emails your way:** no emails, outreach drafts to recruiters found in hiring posts, or a portfolio draft for every application.
-- **Referrals (optional):** a company brief and the top referral contacts, for each strong-fit role or for any company you name.
+Say *"research Travelex"* or *"find referrals at Cvent for the Senior PM role"*. You get:
+
+- **A company brief**, with sources and dates:
+  - what the company does, products and competitors
+  - size and funding, leadership
+  - news from the last 12 months
+  - culture ratings and work mode
+  - open roles and interview process
+  - how you fit, and three sharp questions to ask
+- **A ranked referral list:**
+  - the hiring manager or recruiter first
+  - then warm links: your connections, alumni, ex-colleagues
+  - then product peers and people who post actively
+  - each person with a one-line reason
+- **Draft messages:** connection notes of 300 characters or less, referral requests and recruiter notes. Nothing is ever sent.
+
+It only uses public, professional information. It never guesses emails or collects personal contact details.
+
+## 2. Job hunt autopilot (advanced)
+
+**`skills/job-hunt-autopilot/`**
+
+Searches LinkedIn, Naukri, Hirist, iimjobs, Wellfound, foundit, Talent500, Shine, Randstad, Indeed, remote boards and company career sites. You choose how much it does:
+
+- **Sites:** all of them, or only the ones you name.
+- **List only or apply:** build a scored shortlist in Excel, or apply to the roles that fit.
+- **Emails:** none, outreach drafts to recruiters found in hiring posts, or a portfolio draft for every application.
+- **Referrals:** off, or on, which uses company-referral-finder for each strong-fit role. Needs skill 1 installed.
 - **One tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped, Referrals and All Jobs tabs.
 
-On first use, the skill asks you a few short rounds of questions: target roles, cities, years of experience, pay, resume and the sites you use. It saves the answers as `candidate-profile.md`, and every later run uses that file.
-
-## Example requests
+On first use it asks a few questions (target roles, cities, experience, pay, resume, sites) and saves them as `candidate-profile.md`.
 
 | You say | What it runs |
 |---|---|
-| "start again" | All sites · apply · all emails |
+| "research Travelex" / "referrals at Cvent" | Company brief and referral list (skill 1) |
 | "just scrape LinkedIn" | LinkedIn · list only · no emails |
 | "list jobs on Naukri and Hirist" | Naukri + Hirist · list only · no emails |
+| "list jobs and find referrals" | All sites · list only · referrals for strong fits |
 | "apply but don't write emails" | All sites · apply · no emails |
 | "only check LinkedIn posts and mail" | LinkedIn posts · list only · outreach drafts |
 | "apply to the shortlist" | The "To apply" rows · apply |
-| "list jobs and find referrals" | All sites · list only · referrals for strong fits |
-| "research Travelex" / "referrals at Cvent" | Company brief and referral list only |
+| "start again" | Everything |
 
-## What it will never do
+## What neither skill will ever do
 
-- Send an email or DM. Everything is a Gmail draft for you to review and send.
+- Send an email, DM or connection request. You get drafts and send them yourself.
 - Type passwords or OTPs, create accounts, or accept terms for you.
-- Solve captchas or get around bot checks. You do those steps.
-- Change your profile or account settings without asking.
-- Answer a screening question with something your profile doesn't support. Those go to a "Needs you" list instead.
-
-## Requirements
-
-- Claude with skills enabled, a browser it can drive, and the Gmail connector if you want drafts.
-- You stay signed in to your own job-site accounts in that browser.
-- The Excel tracker uses Claude's xlsx skill.
+- Solve captchas or get around bot checks.
+- Change your account settings without asking.
+- Answer a screening question with something your profile doesn't support.
 
 ## Install and use
 
-- **[INSTALL.md](INSTALL.md):** set it up in the Claude app or Claude Code, and optionally pre-fill your profile.
-- **[USAGE.md](USAGE.md):** example requests, default settings, what you get after each run, and the "Needs you" list.
+- **[INSTALL.md](INSTALL.md):** set up in the Claude app or Claude Code.
+- **[USAGE.md](USAGE.md):** example requests, settings, outputs and the "Needs you" list.
 
-Quick start: install the skill, then say *"list Product Manager jobs on LinkedIn, list only, no emails"*.
+Quick start: install company-referral-finder and say *"research <a company you're applying to>"*.
 
 ## A note on job-site terms
 
-Some job sites restrict automated use in their terms of service. You are responsible for how you use this on your own accounts. Review applications before relying on them, and keep the volume reasonable.
+Some job sites restrict automated use in their terms of service. You are responsible for how you use the autopilot on your own accounts. Review what goes out under your name, and keep the volume reasonable.
 
 ## License
 

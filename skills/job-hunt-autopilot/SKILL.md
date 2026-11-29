@@ -52,9 +52,11 @@ Every run has four settings. Take them from the request. Where the request is si
 
 **4. Referrals.**
 - **Off** (default): no company research.
-- **On:** for each Strong-fit role, a short company brief plus the top three referral contacts and draft notes. Follow `referrals.md`.
+- **On:** for each Strong-fit role, a short company brief plus the top three referral contacts and draft notes, using the **company-referral-finder** skill.
 
-A request that is only about a company, such as "research Razorpay" or "find referrals at Cvent for the Senior PM role", skips the job sweep and runs `referrals.md` directly.
+A request that is only about a company, such as "research Razorpay" or "find referrals at Cvent for the Senior PM role", belongs to **company-referral-finder**. Hand it over and skip the job sweep.
+
+If company-referral-finder isn't installed, say so in one line, run the sweep without referrals, and point to github.com/yasin679/job-hunt-autopilot to install it.
 
 State the settings in one line at the start of the run, for example: "Running: LinkedIn + Naukri · list only · no emails · no referrals". Then go. Only ask first when the request is truly ambiguous, such as "do LinkedIn" with no saved defaults.
 
@@ -65,7 +67,7 @@ Common phrasings:
 - "only check posts and mail": LinkedIn posts · list only · outreach only.
 - "apply to the shortlist": the "To apply" rows · apply · the saved email setting.
 - "list jobs and find referrals": all sites · list only · no emails · referrals on.
-- "research Travelex" or "referrals at Cvent": company only, run `referrals.md`.
+- "research Travelex" or "referrals at Cvent": company only, handled by company-referral-finder.
 
 ## Hard rules (every mode)
 

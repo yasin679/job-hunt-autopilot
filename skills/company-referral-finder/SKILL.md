@@ -5,7 +5,7 @@ description: Research a company in depth (business, size, funding, leadership, n
 
 # Company profile and referral finder
 
-(Standalone version. The same steps also live inside job-hunt-autopilot as `referrals.md`, so keep the two in sync.)
+(Works on its own. job-hunt-autopilot also calls this skill when its Referrals setting is on.)
 
 Input: a company name. Optionally also a job link or role title, and the candidate profile (`candidate-profile.md`, shared with job-hunt-autopilot). With no profile, ask for the candidate's current role, years of experience, target role, colleges and past employers (for alumni matches), and the resume lines they want quoted. Write the brief without a fit section until you have them.
 

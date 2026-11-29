@@ -2,8 +2,8 @@
 
 There are two skill folders:
 
-- `skills/job-hunt-autopilot/`: the full job search. It holds `SKILL.md` and `referrals.md`, so always install the whole folder.
-- `skills/company-referral-finder/`: company research and referrals only, as one `SKILL.md`.
+- `skills/company-referral-finder/`: company research and referrals. It works on its own, so start with this one.
+- `skills/job-hunt-autopilot/`: the full job search. Its Referrals setting uses company-referral-finder, so install both if you want referrals inside job sweeps.
 
 Install one or both the same way. In the Claude app, make one zip per folder. In Claude Code, copy both folders:
 
@@ -25,7 +25,7 @@ You need:
 1. Download this repo:
    - Click **Code → Download ZIP** on GitHub, then unzip it, or
    - run `git clone https://github.com/yasin679/job-hunt-autopilot`.
-2. Make a zip of the skill folder, so the zip contains `job-hunt-autopilot/SKILL.md` and `job-hunt-autopilot/referrals.md`:
+2. Make a zip of each skill folder you want, so each zip contains `<folder>/SKILL.md`:
    - **Windows:** right-click `skills/job-hunt-autopilot` → *Send to* → *Compressed (zipped) folder*.
    - **Mac:** right-click `skills/job-hunt-autopilot` → *Compress*.
 3. In Claude, open **Settings** and find the **Skills** section. It is usually under *Capabilities*, though the wording can change between versions.
