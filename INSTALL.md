@@ -1,6 +1,6 @@
 # How to install
 
-There are two skill folders, `skills/job-hunt-autopilot/` and `skills/company-referral-finder/`, each with one `SKILL.md`. Install one or both the same way: one zip per folder in the Claude app, or copy both folders in Claude Code. Install it whichever way matches how you use Claude.
+There are two skill folders, `skills/job-hunt-autopilot/` and `skills/company-referral-finder/`, each with one `SKILL.md`. Install one or both the same way: one zip per folder in the Claude app, or copy both folders in Claude Code.
 
 ## Before you start
 
