@@ -1,6 +1,6 @@
 ---
 name: company-referral-finder
-description: Research a company in depth (business, size, funding, leadership, news, culture, hiring and interview signals) and find the best people to ask for a referral, with draft connection notes. Use for "research <company>", "company profile of X" or "find referrals at X", with or without job-hunt-autopilot.
+description: Research a company in depth (business, size, funding, leadership, news, culture, hiring and interview signals) and find the best people to ask for a referral, with draft connection notes. Use for "research Razorpay", "company profile of X" or "find referrals at X", with or without job-hunt-autopilot.
 ---
 
 # Company profile and referral finder
