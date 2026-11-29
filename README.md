@@ -1,5 +1,10 @@
 # Job Hunt Autopilot
 
+This repo has two Claude skills:
+
+- **job-hunt-autopilot** (`skills/job-hunt-autopilot/`): searches job sites, applies, drafts outreach and keeps an Excel tracker.
+- **company-referral-finder** (`skills/company-referral-finder/`): builds a full profile of a target company and a ranked list of people to ask for a referral, with draft messages.
+
 A Claude skill that runs your job search across LinkedIn and Indian and remote job portals. You can run all of it or only the parts you want.
 
 - **Pick your sites:** all of them, only LinkedIn, Naukri and Hirist, or just LinkedIn hiring posts.

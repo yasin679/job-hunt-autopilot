@@ -91,3 +91,17 @@ These are things Claude stops and hands back to you:
 - When Claude gets a fact wrong, just correct it ("I have 6 years of PM, not 5"). It updates your profile right away.
 - Start with **list only** for a week to check the fit ratings before you let it apply.
 - Some job sites restrict automated use in their terms. Keep the volume reasonable and review what goes out under your name.
+
+## Company profiles and referrals (company-referral-finder)
+
+Example requests:
+- "research Razorpay for me": the full company brief.
+- "find referrals at Cvent for the Senior PM role": a ranked list of contacts plus draft messages.
+- "referrals for all my To-apply roles": three people per company, in one report.
+
+You get:
+- **A company brief:** snapshot, products, size and funding, leadership, dated news, culture ratings, open roles and interview process, your fit, questions to ask, and sources.
+- **A referral list**, ranked by tier: the hiring manager or recruiter first, then warm links (connections, alumni, ex-colleagues), then same-function peers and people who post actively. Each person has a one-line reason.
+- **Drafts:** connection notes of 300 characters or less, referral requests and recruiter notes. Nothing is sent.
+
+It only uses public, professional information. It never guesses emails or collects personal contact details. For LinkedIn people search, sign in to LinkedIn in the browser yourself.
