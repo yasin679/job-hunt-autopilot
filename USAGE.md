@@ -1,12 +1,13 @@
 # How to use
 
-Type what you want in plain words. The skill works out three settings from what you say:
+Type what you want in plain words. The skill works out four settings from what you say:
 
 | Setting | Choices |
 |---|---|
 | **Sites** | all, or the ones you name (LinkedIn, Naukri, Hirist, iimjobs, Wellfound, foundit, Talent500, Shine, Randstad, Indeed, remote boards, company career sites) |
 | **Action** | **List only** (no applications) or **Apply** |
 | **Emails** | **None**, **Outreach only** (to recruiters found in hiring posts), or **Full** (outreach plus a portfolio email for every application) |
+| **Referrals** | **Off** (default) or **On** (a company brief and the top three referral contacts for each strong-fit role) |
 
 At the start of every run it states the settings in one line, for example:
 
@@ -92,12 +93,13 @@ These are things Claude stops and hands back to you:
 - Start with **list only** for a week to check the fit ratings before you let it apply.
 - Some job sites restrict automated use in their terms. Keep the volume reasonable and review what goes out under your name.
 
-## Company profiles and referrals (company-referral-finder)
+## Company profiles and referrals
 
 Example requests:
 - "research Razorpay for me": the full company brief.
 - "find referrals at Cvent for the Senior PM role": a ranked list of contacts plus draft messages.
 - "referrals for all my To-apply roles": three people per company, in one report.
+- "list jobs and find referrals": a normal list-only sweep, plus referrals for each strong fit.
 
 You get:
 - **A company brief:** snapshot, products, size and funding, leadership, dated news, culture ratings, open roles and interview process, your fit, questions to ask, and sources.

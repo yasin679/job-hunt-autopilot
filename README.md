@@ -1,16 +1,17 @@
 # Job Hunt Autopilot
 
-This repo has two Claude skills:
+One Claude skill, `skills/job-hunt-autopilot/`, for the whole job search:
 
-- **job-hunt-autopilot** (`skills/job-hunt-autopilot/`): searches job sites, applies, drafts outreach and keeps an Excel tracker.
-- **company-referral-finder** (`skills/company-referral-finder/`): builds a full profile of a target company and a ranked list of people to ask for a referral, with draft messages.
+- **Job sweep:** searches job sites, lists or applies, drafts outreach, and keeps an Excel tracker (`SKILL.md`).
+- **Company research and referrals:** a full profile of a target company and a ranked list of people to ask for a referral, with draft messages (`referrals.md`).
 
 **job-hunt-autopilot** runs your job search across LinkedIn and Indian and remote job portals. You can run all of it or only the parts you want.
 
 - **Pick your sites:** all of them, only LinkedIn, Naukri and Hirist, or just LinkedIn hiring posts.
 - **List only or apply:** build a scored shortlist in Excel without applying, or apply to the roles that fit.
 - **Emails your way:** no emails, outreach drafts to recruiters found in hiring posts, or a portfolio draft for every application.
-- **One tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped and All Jobs tabs.
+- **Referrals (optional):** a company brief and the top referral contacts, for each strong-fit role or for any company you name.
+- **One tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped, Referrals and All Jobs tabs.
 
 On first use, the skill asks you a few short rounds of questions: target roles, cities, years of experience, pay, resume and the sites you use. It saves the answers as `candidate-profile.md`, and every later run uses that file.
 
@@ -24,6 +25,8 @@ On first use, the skill asks you a few short rounds of questions: target roles, 
 | "apply but don't write emails" | All sites · apply · no emails |
 | "only check LinkedIn posts and mail" | LinkedIn posts · list only · outreach drafts |
 | "apply to the shortlist" | The "To apply" rows · apply |
+| "list jobs and find referrals" | All sites · list only · referrals for strong fits |
+| "research Travelex" / "referrals at Cvent" | Company brief and referral list only |
 
 ## What it will never do
 

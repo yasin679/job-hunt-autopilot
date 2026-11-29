@@ -1,6 +1,6 @@
 ---
 name: job-hunt-autopilot
-description: Run a job-search cycle for any candidate, fully or in part (pick sites; list only, apply, or apply plus outreach emails), with an Excel tracker; on first use it interviews the candidate to build their profile.
+description: Run a job-search cycle for any candidate, fully or in part (pick sites; list only, apply, or apply plus outreach emails; optional company research and referral contacts), with an Excel tracker. Also use it to research a company or find referrals there. On first use it interviews the candidate to build their profile.
 ---
 
 # Job hunt autopilot
@@ -32,7 +32,7 @@ A run in **List only** mode needs just the targets, the sites and the resume hea
 
 ## Step 1. Work out the run settings
 
-Every run has three settings. Take them from the request. Where the request is silent, use the profile defaults. With no defaults saved, run the full cycle.
+Every run has four settings. Take them from the request. Where the request is silent, use the profile defaults. With no defaults saved, run the full cycle.
 
 **1. Sites.** "all", or the sites named. Examples:
 - "only LinkedIn" runs LinkedIn alone.
@@ -50,7 +50,13 @@ Every run has three settings. Take them from the request. Where the request is s
 - **Outreach only:** drafts to email addresses found in hiring posts, plus DM text. No portfolio drafts per application.
 - **Full:** outreach drafts, plus a portfolio draft for every application.
 
-State the settings in one line at the start of the run, for example: "Running: LinkedIn + Naukri · list only · no emails". Then go. Only ask first when the request is truly ambiguous, such as "do LinkedIn" with no saved defaults.
+**4. Referrals.**
+- **Off** (default): no company research.
+- **On:** for each Strong-fit role, a short company brief plus the top three referral contacts and draft notes. Follow `referrals.md`.
+
+A request that is only about a company, such as "research Razorpay" or "find referrals at Cvent for the Senior PM role", skips the job sweep and runs `referrals.md` directly.
+
+State the settings in one line at the start of the run, for example: "Running: LinkedIn + Naukri · list only · no emails · no referrals". Then go. Only ask first when the request is truly ambiguous, such as "do LinkedIn" with no saved defaults.
 
 Common phrasings:
 - "start again" or "full run": all sites · apply · full.
@@ -58,6 +64,8 @@ Common phrasings:
 - "apply but don't write emails": all sites · apply · no emails.
 - "only check posts and mail": LinkedIn posts · list only · outreach only.
 - "apply to the shortlist": the "To apply" rows · apply · the saved email setting.
+- "list jobs and find referrals": all sites · list only · no emails · referrals on.
+- "research Travelex" or "referrals at Cvent": company only, run `referrals.md`.
 
 ## Hard rules (every mode)
 
@@ -98,7 +106,7 @@ Run only the steps the settings switch on. Use a task list.
    - Portfolio drafts attach the resume and include the portfolio link.
    - Address each to the recruiter's email if known. Otherwise use the candidate's own email as a placeholder.
    - Write 2–3 lines using only the approved resume wording.
-6. **Tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped and All Jobs tabs.
+6. **Tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped, Referrals and All Jobs tabs.
    - Append rows and add a dated note at the front of the Summary that includes the run settings.
    - Recalculate and send the file.
 

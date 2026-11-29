@@ -1,9 +1,6 @@
----
-name: company-referral-finder
-description: Build a full profile of a target company (business, products, size, funding, leadership, news, culture, hiring and interview signals) and a ranked list of people to approach for a referral, with draft connection notes. Use when the candidate names a company or job and asks to research it or find referrals.
----
-
 # Company profile and referral finder
+
+(Part of job-hunt-autopilot. SKILL.md sends requests here for company research and referrals, and for the Referrals setting.)
 
 Input: a company name. Optionally also a job link or role title, and the candidate profile (`candidate-profile.md`, the same file job-hunt-autopilot uses).
 
