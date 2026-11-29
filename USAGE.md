@@ -159,3 +159,38 @@ It reads your Gmail since the last check (the first run looks back 30 days) and:
 - **Gives you a digest:** what needs you today, good news, closed roles, follow-ups drafted, your reply rate by site, and anything it couldn't match.
 
 It never sends, moves, labels or deletes mail, never clicks links in emails, and never accepts or declines interviews for you. It adds interview times to Calendar only if you say yes.
+
+## Interview prep (interview-prep)
+
+Say "prep me for my interview at <company>" and add the round type, date and interviewer names if you have them. When reply-tracker finds an interview invite, it can hand over to this skill.
+
+You get a prep pack (DOCX or PDF) with:
+- a company and interviewer brief
+- what the round will test
+- 12–20 likely questions with answer outlines
+- six to eight STAR stories built only from your real experience
+- your pitches and questions to ask
+- the CTC answer and a logistics checklist
+
+Ask for a **mock round** to practise one question at a time, with feedback and scores. After the interview, share how it went to get thank-you drafts and a tracker update.
+
+## LinkedIn profile (linkedin-optimizer)
+
+Share your profile as a PDF ("Save to PDF" on your profile), as pasted text, or by URL while you're signed in. You get:
+- section scores and the five biggest fixes
+- three headline options and a rewritten About section
+- experience bullets, skills order and Featured ideas
+- Open to Work settings
+- a four-week visibility plan
+
+Paste the text in yourself. It never edits your profile.
+
+## Offers and negotiation (offer-negotiation)
+
+Share offer letters or details, then say "compare these offers" or "help me negotiate". You get:
+- a comparison sheet with guaranteed and expected cash, equity scenarios and % change from your current CTC
+- a market benchmark with sources
+- a negotiation plan with target and walk-away figures
+- negotiation, acceptance, decline and resignation drafts
+
+It never invents competing offers. It's information and drafting, not financial or legal advice.

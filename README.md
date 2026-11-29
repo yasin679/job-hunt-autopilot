@@ -1,6 +1,6 @@
 # Job Hunt Autopilot
 
-Five Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
+Eight Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
 
 ## 1. Company research and referrals (start here)
 
@@ -63,7 +63,46 @@ Say *"check my replies"*, or schedule it daily or weekly. It:
 
 It never sends, moves, labels or deletes any email.
 
-## 5. Job hunt autopilot (advanced)
+## 5. Interview prep
+
+**`skills/interview-prep/`**
+
+Say *"prep me for my interview at Allstate"*. You get a prep pack covering:
+- a company brief and interviewer notes
+- what the role is really testing
+- 12–20 likely questions for that round type
+- six to eight true stories in STAR form, with your real numbers
+- your 60-second pitch and questions to ask them
+- the CTC answer and a logistics checklist
+
+There's an optional one-question-at-a-time **mock interview** with feedback and scores, and thank-you note drafts afterwards.
+
+## 6. LinkedIn optimizer
+
+**`skills/linkedin-optimizer/`**
+
+Share your profile PDF or URL and say *"optimise my LinkedIn"*. You get:
+- section scores and the five biggest fixes
+- three headline options
+- a rewritten About section, experience bullets and skills order
+- what to feature, and Open to Work settings
+- a four-week visibility plan
+
+Everything is copy-paste text. It never edits your live profile.
+
+## 7. Offer and negotiation helper
+
+**`skills/offer-negotiation/`**
+
+Say *"compare these offers"* or *"help me negotiate"*. You get:
+- side-by-side offers, with guaranteed and expected cash, equity scenarios and % hike
+- a market benchmark with sources
+- a negotiation plan
+- negotiation, acceptance and decline email drafts
+
+It never bluffs about competing offers, and it isn't financial or legal advice.
+
+## 8. Job hunt autopilot (advanced)
 
 **`skills/job-hunt-autopilot/`**
 
@@ -84,6 +123,9 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 | "should I apply to this?" + a JD or post | Fit level, score, verdict, then asks about a draft (skill 2) |
 | "tailor my resume for this JD" | Tailored DOCX + PDF and a keyword match report (skill 3) |
 | "check my replies" / "follow up on my applications" | Status updates, reply and follow-up drafts, funnel, digest (skill 4) |
+| "prep me for my interview at X" | Prep pack, optional mock interview (skill 5) |
+| "optimise my LinkedIn" | Scores, fixes, paste-ready rewrites (skill 6) |
+| "compare these offers" / "help me negotiate" | Comparison sheet, benchmark, plan, email drafts (skill 7) |
 | "just scrape LinkedIn" | LinkedIn · list only · no emails |
 | "list jobs on Naukri and Hirist" | Naukri + Hirist · list only · no emails |
 | "list jobs and find referrals" | All sites · list only · referrals for strong fits |

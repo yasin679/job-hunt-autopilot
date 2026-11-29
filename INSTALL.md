@@ -1,10 +1,13 @@
 # How to install
 
-There are five skill folders:
+There are eight skill folders:
 
 - `skills/jd-fit-checker/`: checks one job description or post, ranks the fit and asks whether to draft a mail. It works on its own.
 - `skills/company-referral-finder/`: company research and referrals. It works on its own.
 - `skills/reply-tracker/`: reads Gmail for replies, updates your tracker and drafts follow-ups. Needs the Gmail connector. Calendar is optional.
+- `skills/interview-prep/`: a prep pack and mock interview for a confirmed interview.
+- `skills/linkedin-optimizer/`: LinkedIn profile review and paste-ready rewrites.
+- `skills/offer-negotiation/`: compares offers, benchmarks them and drafts negotiation emails.
 - `skills/resume-tailor/`: tailors your master resume to one JD, as DOCX and PDF. It works on its own, and needs Claude's built-in docx skill (on by default).
 - `skills/job-hunt-autopilot/`: the full job search. Its Referrals setting uses company-referral-finder, so install both if you want referrals inside job sweeps.
 
