@@ -1,9 +1,10 @@
 # How to install
 
-There are three skill folders:
+There are four skill folders:
 
 - `skills/jd-fit-checker/`: checks one job description or post, ranks the fit and asks whether to draft a mail. It works on its own.
 - `skills/company-referral-finder/`: company research and referrals. It works on its own.
+- `skills/resume-tailor/`: tailors your master resume to one JD, as DOCX and PDF. It works on its own, and needs Claude's built-in docx skill (on by default).
 - `skills/job-hunt-autopilot/`: the full job search. Its Referrals setting uses company-referral-finder, so install both if you want referrals inside job sweeps.
 
 Install one or both the same way. In the Claude app, make one zip per folder. In Claude Code, copy both folders:

@@ -1,6 +1,6 @@
 # Job Hunt Autopilot
 
-Three Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all three together.
+Four Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
 
 ## 1. Company research and referrals (start here)
 
@@ -37,7 +37,19 @@ Paste a job description or a hiring post (as text, a link or a screenshot) and a
 
 Paste several posts at once to get them ranked in a table.
 
-## 3. Job hunt autopilot (advanced)
+## 3. Resume tailor
+
+**`skills/resume-tailor/`**
+
+Give it a JD and your master resume, and say *"tailor my resume for this"*. You get:
+
+- **An ATS-friendly DOCX and PDF:** single column, standard sections, named for the company and role.
+- **Honest tailoring only:** it reorders and rewords what's already true in your master resume, using the JD's vocabulary. It never invents skills, numbers or titles. If the JD wants something your resume doesn't show, it asks you first.
+- **A match report:** JD keywords matched before and after (for example 9/18 → 15/18), what was brought forward, and what's still missing.
+
+Works well after jd-fit-checker gives a Strong or Good fit.
+
+## 4. Job hunt autopilot (advanced)
 
 **`skills/job-hunt-autopilot/`**
 
@@ -47,7 +59,7 @@ Searches LinkedIn, Naukri, Hirist, iimjobs, Wellfound, foundit, Talent500, Shine
 - **List only or apply:** build a scored shortlist in Excel, or apply to the roles that fit.
 - **Emails:** none, outreach drafts to recruiters found in hiring posts, or a portfolio draft for every application.
 - **Referrals:** off, or on, which uses company-referral-finder for each strong-fit role. Needs skill 1 installed.
-- **Pairs with skill 2:** paste any job from the tracker into jd-fit-checker for a detailed fit check.
+- **Pairs with skills 2 and 3:** paste any job from the tracker into jd-fit-checker for a detailed fit check, then resume-tailor for a tailored resume.
 - **One tracker:** a master Excel with Summary, Posts & Outreach, Applied, To apply, Not Applied, Skipped, Referrals and All Jobs tabs.
 
 On first use it asks a few questions (target roles, cities, experience, pay, resume, sites) and saves them as `candidate-profile.md`.
@@ -56,6 +68,7 @@ On first use it asks a few questions (target roles, cities, experience, pay, res
 |---|---|
 | "research Travelex" / "referrals at Cvent" | Company brief and referral list (skill 1) |
 | "should I apply to this?" + a JD or post | Fit level, score, verdict, then asks about a draft (skill 2) |
+| "tailor my resume for this JD" | Tailored DOCX + PDF and a keyword match report (skill 3) |
 | "just scrape LinkedIn" | LinkedIn · list only · no emails |
 | "list jobs on Naukri and Hirist" | Naukri + Hirist · list only · no emails |
 | "list jobs and find referrals" | All sites · list only · referrals for strong fits |

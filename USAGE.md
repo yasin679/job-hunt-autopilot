@@ -124,3 +124,20 @@ You get:
 - **Draft question:** email, LinkedIn message, both, or none. Drafts use only your approved resume lines. Email drafts go to Gmail with your resume attached. Nothing is sent.
 
 With several posts, you get a ranked table, and one question about which ones to draft for.
+
+## Tailoring your resume (resume-tailor)
+
+Give it a JD (text, link or screenshot) and your master resume, which it reads from `candidate-profile.md` or asks for, then say:
+- "tailor my resume for this JD"
+- "make a resume for the Allstate API PM role"
+- "tailor for these 3 roles"
+
+You get:
+- **DOCX and PDF** named like `Jane_Doe_Resume_Allstate_Digital_PM.pdf`: single column, ATS-safe, one or two pages.
+- **A match report:** keyword match before and after, what was brought forward, what's still missing, and any questions.
+
+How it stays honest:
+- It only reorders and rewords facts already in your master resume or profile.
+- If the JD wants something your resume doesn't show, it asks "have you done X?". It adds the point only after you say yes, and offers to save it to your profile.
+- Titles, dates, team sizes and numbers are never changed or inflated.
+- A hard blocker from jd-fit-checker (for example a mandatory domain you don't have) is flagged first, because tailoring can't fix it.
