@@ -183,7 +183,7 @@ Share your profile as a PDF ("Save to PDF" on your profile), as pasted text, or 
 - Open to Work settings
 - a four-week visibility plan
 
-Paste the text in yourself. It never edits your profile.
+If your profile or resume is thin, it first asks 6–8 short questions (what you're proudest of, rough numbers, scope, tools) and uses marked placeholders for anything you can't answer, never made-up claims. Paste the text in yourself, or ask it to apply named sections live.
 
 ## Naukri profile (naukri-optimizer)
 
@@ -195,7 +195,7 @@ Sign in to Naukri in the browser (or paste your profile text) and say "optimise 
 - the career preferences to set (roles, cities, job type, expected CTC from your profile)
 - a freshness routine: small real updates every few days, resume re-upload when it changes, weekly check of search appearances
 
-It never changes CTC, notice period, visibility or contact details on its own, and never buys paid boosts. If you want it to apply changes live, name the sections and it changes only those.
+If your profile is thin, it asks a few short questions first, the same way linkedin-optimizer does. It never changes CTC, notice period, visibility or contact details on its own, and never buys paid boosts. If you want it to apply changes live, name the sections and it changes only those.
 
 ## Offers and negotiation (offer-negotiation)
 

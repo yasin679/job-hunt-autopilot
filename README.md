@@ -88,7 +88,7 @@ Share your profile PDF or URL and say *"optimise my LinkedIn"*. You get:
 - what to feature, and Open to Work settings
 - a four-week visibility plan
 
-Everything is copy-paste text. It never edits your live profile.
+If there isn't much to work with, it asks a few short questions first so the rewrites have real results and numbers. Everything is copy-paste text. It only edits your live profile if you ask, and only the sections you name.
 
 ## 7. Naukri optimizer
 
@@ -102,7 +102,7 @@ Say *"optimise my Naukri"* while signed in to Naukri, or paste your profile. You
 - the career preferences to set
 - a freshness routine so you keep showing up in recruiter searches
 
-Everything is copy-paste text. It only edits your live profile if you ask, and only the sections you name.
+If there isn't much to work with, it asks a few short questions first. Everything is copy-paste text. It only edits your live profile if you ask, and only the sections you name.
 
 ## 8. Offer and negotiation helper
 
