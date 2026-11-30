@@ -185,6 +185,18 @@ Share your profile as a PDF ("Save to PDF" on your profile), as pasted text, or 
 
 Paste the text in yourself. It never edits your profile.
 
+## Naukri profile (naukri-optimizer)
+
+Sign in to Naukri in the browser (or paste your profile text) and say "optimise my Naukri" or "why am I not getting Naukri calls". You get:
+- section scores and the five biggest fixes
+- three resume headline options and a rewritten profile summary
+- key skills to keep, add and remove, with reasons
+- employment bullets, an IT skills table and projects
+- the career preferences to set (roles, cities, job type, expected CTC from your profile)
+- a freshness routine: small real updates every few days, resume re-upload when it changes, weekly check of search appearances
+
+It never changes CTC, notice period, visibility or contact details on its own, and never buys paid boosts. If you want it to apply changes live, name the sections and it changes only those.
+
 ## Offers and negotiation (offer-negotiation)
 
 Share offer letters or details, then say "compare these offers" or "help me negotiate". You get:

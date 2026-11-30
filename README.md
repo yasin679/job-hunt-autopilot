@@ -1,6 +1,6 @@
 # Job Hunt Autopilot
 
-Eight Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
+Nine Claude skills for a smarter job search in India and remote roles. Install any one on its own, or all of them together.
 
 ## 1. Company research and referrals (start here)
 
@@ -90,7 +90,21 @@ Share your profile PDF or URL and say *"optimise my LinkedIn"*. You get:
 
 Everything is copy-paste text. It never edits your live profile.
 
-## 7. Offer and negotiation helper
+## 7. Naukri optimizer
+
+**`skills/naukri-optimizer/`**
+
+Say *"optimise my Naukri"* while signed in to Naukri, or paste your profile. You get:
+- section scores and the five biggest fixes
+- three resume headline options
+- key skills to keep, add and remove
+- a rewritten profile summary, employment bullets, IT skills and projects
+- the career preferences to set
+- a freshness routine so you keep showing up in recruiter searches
+
+Everything is copy-paste text. It only edits your live profile if you ask, and only the sections you name.
+
+## 8. Offer and negotiation helper
 
 **`skills/offer-negotiation/`**
 
@@ -102,7 +116,7 @@ Say *"compare these offers"* or *"help me negotiate"*. You get:
 
 It never bluffs about competing offers, and it isn't financial or legal advice.
 
-## 8. Job hunt autopilot (advanced)
+## 9. Job hunt autopilot (advanced)
 
 **`skills/job-hunt-autopilot/`**
 
