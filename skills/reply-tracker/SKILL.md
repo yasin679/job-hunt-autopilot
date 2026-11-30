@@ -23,6 +23,9 @@ Needs:
 - Flag likely scams: fees or deposits, payment for training or equipment, requests for ID or bank details before an offer, or a free-mail sender claiming to be a large company. Never draft replies to these.
 - Only create calendar events if the candidate says yes. Add the event as tentative, with the details from the email.
 - One follow-up per role, ever. Never draft a second nudge if a follow-up was already drafted or sent.
+- Open every thread in full before deciding it has no reply or no earlier follow-up. Thread search results can show only the latest message, so the message count in search results is not reliable.
+- Copy recipient addresses exactly as they appear in the original sent message. Some search tools display addresses without their dots (for example `firstname.lastname@` shown as `firstnamelastname@`), and a follow-up sent to that address bounces.
+- After the candidate sends drafts, check for delivery-failure bounces on the next run and redraft to the correct address.
 
 ## Step 1. Set the window
 
